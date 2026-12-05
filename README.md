@@ -48,4 +48,4 @@ Run all cells. The last one launches the Dash app inside the notebook.
 
 ---
 
-Darshil Shethia · [LinkedIn](https://www.linkedin.com/in/darshildipenshethia/) · MIT licence
+Darshil Shethia · [LinkedIn](https://www.linkedin.com/in/darshildipenshethia/) · Apache 2.0 licence
