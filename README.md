@@ -1,48 +1,51 @@
-# RERA Guardian: Rental Compliance & Gap Analysis Engine
+# RERA Guardian: Dubai Rent Compliance Gap Engine
 
-**RERA Guardian** is a data science and analytics project designed to monitor the Dubai rental market for "Shadow Inflation"—the discrepancy between official RERA (Real Estate Regulatory Agency) rent limits and actual market asking prices.
+**Business question:** Where are Dubai landlords asking more than the official RERA rent index allows, by how much, and what can a tenant, regulator or investor do about it?
 
-## Project Overview
+![Compliance gap by zone](images/compliance-gap-by-zone.png)
 
-This repository contains a comprehensive Jupyter Notebook that simulates an end-to-end data pipeline:
+> **Data note.** All data in this project is **synthetic**: legal baselines, listings and social posts are simulated to test the method. It is not connected to the Dubai Land Department or RERA, and building names in the outputs are illustrative only. Plug in real listings and the pipeline runs unchanged.
 
-1.  **Data Simulation**: Generates synthetic datasets for:
-    *   **Legal Baseline**: RERA calculator proxies for various zones (Business Bay, Marina, etc.).
-    *   **Market Listings**: Realistic rental listings with "greedy" pricing in overheated zones.
-    *   **Social Sentiment**: Simulated Reddit discussions analyzed using NLP.
-2.  **Data Engineering**: Uses **SQLite** to model the data and **SQLAlchemy/Pandas** for ETL (Extract, Transform, Load) processes.
-3.  **Analytics**: Calculates "Compliance Gaps" and flags high-risk buildings.
-4.  **Visualization**: Interactive **Plotly** charts and a built-in **Dash** application ("Negotiation Cockpit").
+---
 
-## Installation & Usage
+## What it does
 
-1.  **Clone the repository**:
-    ```bash
-    git clone <repo-url>
-    cd rera-guardian
-    ```
+1. **Builds the legal baseline:** RERA-style lower and upper rent limits by zone, property type, bedrooms and month (432 records).
+2. **Compares it with the market:** 300 listings, with "shadow inflation" seeded into overheated zones.
+3. **Reads tenant sentiment:** 80 Reddit-style posts scored with a DistilBERT sentiment model.
+4. **Computes the compliance gap:** `(average market ask − RERA upper limit) ÷ RERA upper limit`, per zone, unit type and month, and flags the buildings most consistently over the limit.
+5. **Puts it in a dashboard:** a Plotly Dash "Negotiation Cockpit" where a tenant enters an asking rent and sees whether it is fair.
 
-2.  **Install dependencies**:
-    ```bash
-    pip install -r requirements.txt
-    ```
+## What it shows (on the simulated data)
 
-3.  **Run the Notebook**:
-    ```bash
-    jupyter notebook RERA_Guardian.ipynb
-    ```
+- In the seeded zones (Downtown Dubai, Dubai Marina) asking rents run **20 to 30% above** the legal index: inflation that official statistics would not show.
+- Zones with the largest gaps also carry the most negative tenant sentiment, so the gap is a usable early-warning signal.
 
-4.  **Explore the Dashboard**:
-    Run all cells in the notebook. The final cell launches an inline Dash app where you can explore compliance heatmaps and check if a specific rent ask is fair.
+**Who would use it:** regulators to target inspections, tenants to negotiate with evidence before signing, investors to spot zones where rent can rise and still stay compliant.
 
-## Key Technologies
+<p>
+<img src="images/dashboard.png" width="49%" alt="Compliance dashboard">
+<img src="images/negotiation-cockpit-1.png" width="49%" alt="Negotiation cockpit">
+</p>
 
-*   **Python 3.8+**
-*   **Pandas & NumPy**: Data manipulation.
-*   **SQLite**: Local relational database.
-*   **HuggingFace Transformers**: NLP for sentiment analysis.(distilbert/distilbert-base-uncased-finetuned-sst-2-english)
-*   **Plotly & Dash**: Interactive visualizations and dashboarding.
+## How it's built
 
-## Disclaimer
+| Layer | Tools |
+|---|---|
+| Storage | SQLite star schema: legal baseline, market listings, sentiment, gap indices (`rera_guardian.db`) |
+| ETL | pandas + SQLAlchemy |
+| NLP | Hugging Face Transformers (DistilBERT, SST-2) |
+| Analytics & UI | Plotly, Dash |
 
-This project uses **synthetic data** for demonstration purposes. It is not connected to the official Dubai Land Department (DLD) or RERA APIs.
+## Run it
+
+```bash
+pip install -r requirements.txt
+jupyter notebook RERA_Guardian.ipynb
+```
+
+Run all cells. The last one launches the Dash app inside the notebook.
+
+---
+
+Darshil Shethia · [LinkedIn](https://www.linkedin.com/in/darshildipenshethia/) · MIT licence
