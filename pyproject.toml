@@ -1,0 +1,49 @@
+[build-system]
+requires = ["hatchling>=1.27"]
+build-backend = "hatchling.build"
+
+[project]
+name = "rera-guardian"
+version = "1.0.0"
+description = "Check Dubai rent renewals against the Decree 43 cap and measure how far new-listing asks run above the RERA index."
+readme = "README.md"
+license = "Apache-2.0"
+license-files = ["LICENSE"]
+authors = [{ name = "Darshil Shethia" }]
+requires-python = ">=3.10"
+keywords = ["dubai", "rera", "rent", "real-estate", "compliance", "analytics"]
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "Intended Audience :: Financial and Insurance Industry",
+    "Topic :: Office/Business :: Financial",
+]
+dependencies = [
+    "pandas>=2.1",
+    "numpy>=1.26",
+]
+
+[project.optional-dependencies]
+app = ["dash>=2.17", "plotly>=5.22"]
+notebook = ["matplotlib>=3.8", "jupyterlab>=4"]
+dev = ["pytest>=8", "pytest-cov>=5", "ruff>=0.6", "dash>=2.17", "plotly>=5.22"]
+
+[project.scripts]
+rera-guardian = "rera_guardian.cli:main"
+
+[project.urls]
+Repository = "https://github.com/Darshil562002/rera-guardian-dubai-rent-gap"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/rera_guardian"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-q"
+
+[tool.ruff]
+line-length = 120
+target-version = "py310"
+src = ["src", "tests"]
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "B", "UP", "SIM"]

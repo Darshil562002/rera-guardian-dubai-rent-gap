@@ -1,0 +1,721 @@
+listing_id,zone,building,property_type,bedrooms,month,asking_rent
+L00001,Business Bay,BB-01,Apartment,3,2025-10,185100.0
+L00002,Business Bay,BB-02,Villa,2,2025-02,212400.0
+L00003,Business Bay,BB-04,Apartment,1,2025-02,104600.0
+L00004,Business Bay,BB-05,Villa,1,2025-08,156100.0
+L00005,Business Bay,BB-01,Apartment,3,2025-07,173200.0
+L00006,Business Bay,BB-01,Apartment,3,2025-10,174100.0
+L00007,Business Bay,BB-05,Apartment,2,2025-10,142500.0
+L00008,Business Bay,BB-04,Apartment,2,2025-02,132100.0
+L00009,Business Bay,BB-03,Apartment,2,2025-04,145100.0
+L00010,Business Bay,BB-03,Apartment,1,2025-02,103900.0
+L00011,Business Bay,BB-06,Villa,2,2025-06,226600.0
+L00012,Business Bay,BB-05,Villa,1,2025-10,167400.0
+L00013,Business Bay,BB-02,Apartment,1,2025-09,103300.0
+L00014,Business Bay,BB-05,Apartment,2,2025-10,137000.0
+L00015,Business Bay,BB-04,Apartment,1,2025-06,110400.0
+L00016,Business Bay,BB-03,Apartment,2,2025-09,136400.0
+L00017,Business Bay,BB-04,Apartment,2,2025-08,144700.0
+L00018,Business Bay,BB-04,Apartment,1,2025-01,98700.0
+L00019,Business Bay,BB-06,Apartment,1,2025-11,106700.0
+L00020,Business Bay,BB-06,Apartment,2,2025-04,137500.0
+L00021,Business Bay,BB-06,Apartment,3,2025-08,167700.0
+L00022,Business Bay,BB-03,Apartment,2,2025-01,138500.0
+L00023,Business Bay,BB-05,Apartment,1,2025-02,102700.0
+L00024,Business Bay,BB-03,Apartment,1,2025-06,101300.0
+L00025,Business Bay,BB-04,Apartment,1,2025-05,95600.0
+L00026,Business Bay,BB-03,Apartment,1,2025-11,111400.0
+L00027,Business Bay,BB-02,Apartment,1,2025-10,102100.0
+L00028,Business Bay,BB-01,Villa,2,2025-02,195000.0
+L00029,Business Bay,BB-05,Apartment,1,2025-04,92600.0
+L00030,Business Bay,BB-01,Apartment,1,2025-10,103400.0
+L00031,Business Bay,BB-01,Apartment,1,2025-08,103600.0
+L00032,Business Bay,BB-05,Apartment,1,2025-01,101800.0
+L00033,Business Bay,BB-05,Apartment,1,2025-02,94900.0
+L00034,Business Bay,BB-06,Apartment,2,2025-07,136100.0
+L00035,Business Bay,BB-01,Apartment,2,2025-12,147300.0
+L00036,Business Bay,BB-02,Apartment,3,2025-06,163200.0
+L00037,Business Bay,BB-04,Apartment,1,2025-06,99300.0
+L00038,Business Bay,BB-06,Apartment,3,2025-06,174500.0
+L00039,Business Bay,BB-04,Apartment,1,2025-02,97400.0
+L00040,Business Bay,BB-01,Apartment,2,2025-04,137300.0
+L00041,Business Bay,BB-02,Villa,1,2025-02,151400.0
+L00042,Business Bay,BB-01,Apartment,3,2025-07,182000.0
+L00043,Business Bay,BB-06,Villa,1,2025-04,160000.0
+L00044,Business Bay,BB-06,Villa,1,2025-04,157300.0
+L00045,Business Bay,BB-02,Villa,3,2025-06,301800.0
+L00046,Business Bay,BB-06,Villa,2,2025-11,240800.0
+L00047,Business Bay,BB-01,Apartment,1,2025-10,105900.0
+L00048,Business Bay,BB-05,Apartment,3,2025-09,161400.0
+L00049,Business Bay,BB-01,Villa,1,2025-02,156700.0
+L00050,Business Bay,BB-03,Villa,1,2025-08,155700.0
+L00051,Business Bay,BB-06,Villa,2,2025-10,221100.0
+L00052,Business Bay,BB-06,Apartment,1,2025-01,103400.0
+L00053,Business Bay,BB-06,Apartment,2,2025-02,125800.0
+L00054,Business Bay,BB-03,Villa,2,2025-03,200700.0
+L00055,Business Bay,BB-05,Apartment,3,2025-02,165500.0
+L00056,Business Bay,BB-06,Apartment,2,2025-04,146700.0
+L00057,Business Bay,BB-04,Villa,1,2025-04,163700.0
+L00058,Business Bay,BB-01,Apartment,1,2025-08,103900.0
+L00059,Business Bay,BB-01,Apartment,3,2025-12,174100.0
+L00060,Business Bay,BB-03,Apartment,1,2025-06,108800.0
+L00061,Business Bay,BB-02,Apartment,1,2025-10,102400.0
+L00062,Business Bay,BB-05,Villa,2,2025-08,214700.0
+L00063,Business Bay,BB-01,Apartment,2,2025-05,123100.0
+L00064,Business Bay,BB-02,Apartment,1,2025-06,95400.0
+L00065,Business Bay,BB-06,Apartment,1,2025-10,101100.0
+L00066,Business Bay,BB-03,Villa,1,2025-02,158000.0
+L00067,Business Bay,BB-06,Apartment,1,2025-12,103400.0
+L00068,Business Bay,BB-03,Apartment,1,2025-02,101500.0
+L00069,Business Bay,BB-05,Apartment,2,2025-01,135900.0
+L00070,Business Bay,BB-05,Apartment,3,2025-04,164500.0
+L00071,Business Bay,BB-04,Apartment,1,2025-01,111700.0
+L00072,Business Bay,BB-04,Apartment,1,2025-07,95700.0
+L00073,Business Bay,BB-01,Apartment,3,2025-11,158800.0
+L00074,Business Bay,BB-06,Villa,3,2025-11,274500.0
+L00075,Business Bay,BB-04,Apartment,2,2025-10,138700.0
+L00076,Business Bay,BB-05,Apartment,3,2025-07,148200.0
+L00077,Business Bay,BB-05,Apartment,1,2025-05,99200.0
+L00078,Business Bay,BB-03,Apartment,1,2025-06,92800.0
+L00079,Business Bay,BB-04,Apartment,1,2025-05,95200.0
+L00080,Business Bay,BB-02,Villa,3,2025-04,301800.0
+L00081,Business Bay,BB-05,Apartment,3,2025-04,175900.0
+L00082,Business Bay,BB-02,Apartment,2,2025-10,134000.0
+L00083,Business Bay,BB-02,Apartment,2,2025-09,137500.0
+L00084,Business Bay,BB-06,Apartment,2,2025-08,144200.0
+L00085,Business Bay,BB-04,Apartment,3,2025-12,171800.0
+L00086,Business Bay,BB-03,Apartment,2,2025-08,130400.0
+L00087,Business Bay,BB-01,Apartment,1,2025-04,102700.0
+L00088,Business Bay,BB-01,Apartment,2,2025-07,140300.0
+L00089,Business Bay,BB-05,Apartment,2,2025-10,123100.0
+L00090,Business Bay,BB-01,Apartment,1,2025-12,112900.0
+L00091,Business Bay,BB-03,Apartment,2,2025-08,144800.0
+L00092,Business Bay,BB-05,Villa,2,2025-05,222300.0
+L00093,Business Bay,BB-05,Apartment,1,2025-05,103500.0
+L00094,Business Bay,BB-01,Apartment,1,2025-12,113000.0
+L00095,Business Bay,BB-02,Villa,2,2025-07,231200.0
+L00096,Business Bay,BB-01,Villa,2,2025-05,229500.0
+L00097,Business Bay,BB-03,Villa,2,2025-02,191500.0
+L00098,Business Bay,BB-03,Apartment,1,2025-08,110300.0
+L00099,Business Bay,BB-05,Apartment,2,2025-10,133200.0
+L00100,Business Bay,BB-01,Villa,2,2025-04,200500.0
+L00101,Business Bay,BB-03,Villa,1,2025-12,171000.0
+L00102,Business Bay,BB-01,Villa,2,2025-02,218000.0
+L00103,Business Bay,BB-04,Villa,1,2025-02,153800.0
+L00104,Business Bay,BB-03,Apartment,1,2025-02,97900.0
+L00105,Business Bay,BB-02,Apartment,1,2025-08,107400.0
+L00106,Business Bay,BB-05,Villa,1,2025-08,142200.0
+L00107,Business Bay,BB-02,Villa,3,2025-01,274400.0
+L00108,Business Bay,BB-06,Villa,1,2025-09,157500.0
+L00109,Business Bay,BB-01,Apartment,2,2025-02,136000.0
+L00110,Business Bay,BB-01,Apartment,2,2025-11,133000.0
+L00111,Business Bay,BB-01,Apartment,3,2025-04,158000.0
+L00112,Business Bay,BB-04,Apartment,1,2025-01,99000.0
+L00113,Business Bay,BB-03,Apartment,1,2025-09,99800.0
+L00114,Business Bay,BB-03,Apartment,2,2025-12,139100.0
+L00115,Business Bay,BB-06,Apartment,3,2025-07,170300.0
+L00116,Business Bay,BB-03,Apartment,2,2025-07,146600.0
+L00117,Business Bay,BB-01,Apartment,1,2025-02,111300.0
+L00118,Business Bay,BB-01,Apartment,1,2025-02,106300.0
+L00119,Business Bay,BB-04,Apartment,2,2025-06,139800.0
+L00120,Business Bay,BB-01,Apartment,2,2025-05,128100.0
+L00121,Jumeirah Village Circle,JVC-06,Apartment,2,2025-01,95400.0
+L00122,Jumeirah Village Circle,JVC-01,Apartment,2,2025-07,90200.0
+L00123,Jumeirah Village Circle,JVC-04,Apartment,2,2025-08,97800.0
+L00124,Jumeirah Village Circle,JVC-02,Apartment,1,2025-06,68500.0
+L00125,Jumeirah Village Circle,JVC-05,Villa,3,2025-09,185500.0
+L00126,Jumeirah Village Circle,JVC-05,Apartment,1,2025-07,64500.0
+L00127,Jumeirah Village Circle,JVC-03,Apartment,1,2025-06,71900.0
+L00128,Jumeirah Village Circle,JVC-05,Apartment,1,2025-01,65100.0
+L00129,Jumeirah Village Circle,JVC-05,Apartment,1,2025-04,59300.0
+L00130,Jumeirah Village Circle,JVC-05,Apartment,1,2025-11,66000.0
+L00131,Jumeirah Village Circle,JVC-05,Apartment,3,2025-02,129200.0
+L00132,Jumeirah Village Circle,JVC-03,Apartment,2,2025-10,84200.0
+L00133,Jumeirah Village Circle,JVC-05,Apartment,1,2025-05,70500.0
+L00134,Jumeirah Village Circle,JVC-05,Apartment,1,2025-07,71500.0
+L00135,Jumeirah Village Circle,JVC-06,Apartment,3,2025-12,127000.0
+L00136,Jumeirah Village Circle,JVC-04,Apartment,1,2025-02,72300.0
+L00137,Jumeirah Village Circle,JVC-06,Apartment,2,2025-10,90700.0
+L00138,Jumeirah Village Circle,JVC-02,Villa,1,2025-03,97100.0
+L00139,Jumeirah Village Circle,JVC-02,Apartment,2,2025-04,77800.0
+L00140,Jumeirah Village Circle,JVC-01,Apartment,3,2025-02,114800.0
+L00141,Jumeirah Village Circle,JVC-04,Apartment,2,2025-08,93100.0
+L00142,Jumeirah Village Circle,JVC-05,Apartment,1,2025-05,68800.0
+L00143,Jumeirah Village Circle,JVC-02,Apartment,3,2025-06,114400.0
+L00144,Jumeirah Village Circle,JVC-03,Apartment,3,2025-11,108600.0
+L00145,Jumeirah Village Circle,JVC-04,Apartment,1,2025-06,67300.0
+L00146,Jumeirah Village Circle,JVC-06,Apartment,1,2025-12,72900.0
+L00147,Jumeirah Village Circle,JVC-02,Apartment,3,2025-03,117300.0
+L00148,Jumeirah Village Circle,JVC-03,Apartment,1,2025-04,68200.0
+L00149,Jumeirah Village Circle,JVC-02,Apartment,3,2025-09,125400.0
+L00150,Jumeirah Village Circle,JVC-06,Apartment,3,2025-06,98700.0
+L00151,Jumeirah Village Circle,JVC-02,Apartment,3,2025-12,122700.0
+L00152,Jumeirah Village Circle,JVC-04,Apartment,2,2025-09,93700.0
+L00153,Jumeirah Village Circle,JVC-03,Villa,1,2025-12,122600.0
+L00154,Jumeirah Village Circle,JVC-06,Apartment,1,2025-09,63300.0
+L00155,Jumeirah Village Circle,JVC-04,Apartment,3,2025-10,118500.0
+L00156,Jumeirah Village Circle,JVC-02,Apartment,2,2025-12,100400.0
+L00157,Jumeirah Village Circle,JVC-02,Villa,3,2025-07,192900.0
+L00158,Jumeirah Village Circle,JVC-02,Apartment,1,2025-01,62300.0
+L00159,Jumeirah Village Circle,JVC-06,Apartment,2,2025-09,88000.0
+L00160,Jumeirah Village Circle,JVC-05,Villa,1,2025-09,105500.0
+L00161,Jumeirah Village Circle,JVC-01,Villa,1,2025-08,110800.0
+L00162,Jumeirah Village Circle,JVC-02,Apartment,1,2025-09,66800.0
+L00163,Jumeirah Village Circle,JVC-04,Apartment,3,2025-09,127300.0
+L00164,Jumeirah Village Circle,JVC-05,Apartment,2,2025-11,91400.0
+L00165,Jumeirah Village Circle,JVC-01,Villa,1,2025-04,111000.0
+L00166,Jumeirah Village Circle,JVC-05,Apartment,3,2025-05,128400.0
+L00167,Jumeirah Village Circle,JVC-04,Apartment,1,2025-04,69500.0
+L00168,Jumeirah Village Circle,JVC-02,Apartment,2,2025-12,94300.0
+L00169,Jumeirah Village Circle,JVC-03,Apartment,1,2025-11,75700.0
+L00170,Jumeirah Village Circle,JVC-01,Apartment,1,2025-01,62900.0
+L00171,Jumeirah Village Circle,JVC-06,Apartment,1,2025-08,61400.0
+L00172,Jumeirah Village Circle,JVC-06,Apartment,1,2025-10,68300.0
+L00173,Jumeirah Village Circle,JVC-03,Apartment,3,2025-03,110100.0
+L00174,Jumeirah Village Circle,JVC-06,Apartment,2,2025-09,88500.0
+L00175,Jumeirah Village Circle,JVC-06,Apartment,1,2025-03,76200.0
+L00176,Jumeirah Village Circle,JVC-01,Apartment,2,2025-07,96100.0
+L00177,Jumeirah Village Circle,JVC-06,Villa,2,2025-06,142300.0
+L00178,Jumeirah Village Circle,JVC-03,Apartment,1,2025-03,65000.0
+L00179,Jumeirah Village Circle,JVC-02,Apartment,1,2025-12,73100.0
+L00180,Jumeirah Village Circle,JVC-06,Apartment,1,2025-12,59800.0
+L00181,Jumeirah Village Circle,JVC-04,Apartment,2,2025-01,95400.0
+L00182,Jumeirah Village Circle,JVC-01,Apartment,1,2025-01,70400.0
+L00183,Jumeirah Village Circle,JVC-06,Apartment,1,2025-09,67600.0
+L00184,Jumeirah Village Circle,JVC-02,Apartment,1,2025-05,63200.0
+L00185,Jumeirah Village Circle,JVC-01,Apartment,2,2025-01,81300.0
+L00186,Jumeirah Village Circle,JVC-03,Apartment,3,2025-06,114300.0
+L00187,Jumeirah Village Circle,JVC-02,Apartment,2,2025-04,85700.0
+L00188,Jumeirah Village Circle,JVC-03,Apartment,3,2025-03,106000.0
+L00189,Jumeirah Village Circle,JVC-03,Apartment,1,2025-06,69800.0
+L00190,Jumeirah Village Circle,JVC-02,Villa,1,2025-02,111400.0
+L00191,Jumeirah Village Circle,JVC-05,Apartment,2,2025-01,94800.0
+L00192,Jumeirah Village Circle,JVC-01,Apartment,3,2025-07,116100.0
+L00193,Jumeirah Village Circle,JVC-02,Apartment,1,2025-11,67400.0
+L00194,Jumeirah Village Circle,JVC-06,Apartment,3,2025-11,110200.0
+L00195,Jumeirah Village Circle,JVC-06,Villa,1,2025-08,103100.0
+L00196,Jumeirah Village Circle,JVC-01,Apartment,2,2025-04,97200.0
+L00197,Jumeirah Village Circle,JVC-04,Apartment,1,2025-05,68700.0
+L00198,Jumeirah Village Circle,JVC-05,Apartment,1,2025-05,62300.0
+L00199,Jumeirah Village Circle,JVC-06,Apartment,1,2025-09,69500.0
+L00200,Jumeirah Village Circle,JVC-01,Apartment,1,2025-08,63800.0
+L00201,Jumeirah Village Circle,JVC-01,Apartment,3,2025-03,113300.0
+L00202,Jumeirah Village Circle,JVC-06,Villa,2,2025-01,143300.0
+L00203,Jumeirah Village Circle,JVC-04,Villa,2,2025-11,139400.0
+L00204,Jumeirah Village Circle,JVC-02,Apartment,2,2025-04,93300.0
+L00205,Jumeirah Village Circle,JVC-03,Villa,1,2025-08,115400.0
+L00206,Jumeirah Village Circle,JVC-01,Villa,1,2025-03,101600.0
+L00207,Jumeirah Village Circle,JVC-02,Apartment,2,2025-07,98600.0
+L00208,Jumeirah Village Circle,JVC-05,Apartment,3,2025-07,113300.0
+L00209,Jumeirah Village Circle,JVC-06,Apartment,2,2025-07,93100.0
+L00210,Jumeirah Village Circle,JVC-03,Apartment,3,2025-05,111800.0
+L00211,Jumeirah Village Circle,JVC-01,Apartment,3,2025-09,113000.0
+L00212,Jumeirah Village Circle,JVC-05,Villa,3,2025-03,169300.0
+L00213,Jumeirah Village Circle,JVC-03,Apartment,3,2025-06,115200.0
+L00214,Jumeirah Village Circle,JVC-03,Apartment,2,2025-07,93800.0
+L00215,Jumeirah Village Circle,JVC-06,Apartment,3,2025-07,110400.0
+L00216,Jumeirah Village Circle,JVC-06,Apartment,1,2025-10,76100.0
+L00217,Jumeirah Village Circle,JVC-03,Villa,1,2025-01,117000.0
+L00218,Jumeirah Village Circle,JVC-06,Apartment,1,2025-11,81800.0
+L00219,Jumeirah Village Circle,JVC-04,Apartment,2,2025-07,89700.0
+L00220,Jumeirah Village Circle,JVC-04,Apartment,1,2025-06,68700.0
+L00221,Jumeirah Village Circle,JVC-05,Apartment,2,2025-02,79600.0
+L00222,Jumeirah Village Circle,JVC-01,Apartment,1,2025-12,69000.0
+L00223,Jumeirah Village Circle,JVC-04,Apartment,1,2025-11,63500.0
+L00224,Jumeirah Village Circle,JVC-03,Apartment,1,2025-07,69000.0
+L00225,Jumeirah Village Circle,JVC-01,Villa,2,2025-06,129800.0
+L00226,Jumeirah Village Circle,JVC-06,Apartment,1,2025-02,66200.0
+L00227,Jumeirah Village Circle,JVC-02,Villa,3,2025-11,175300.0
+L00228,Jumeirah Village Circle,JVC-03,Apartment,1,2025-12,74300.0
+L00229,Jumeirah Village Circle,JVC-02,Apartment,3,2025-07,109800.0
+L00230,Jumeirah Village Circle,JVC-03,Apartment,1,2025-07,66700.0
+L00231,Jumeirah Village Circle,JVC-01,Apartment,2,2025-11,95700.0
+L00232,Jumeirah Village Circle,JVC-06,Apartment,2,2025-05,90200.0
+L00233,Jumeirah Village Circle,JVC-01,Villa,1,2025-03,105500.0
+L00234,Jumeirah Village Circle,JVC-05,Apartment,3,2025-02,108100.0
+L00235,Jumeirah Village Circle,JVC-04,Apartment,1,2025-05,71200.0
+L00236,Jumeirah Village Circle,JVC-01,Villa,1,2025-11,113800.0
+L00237,Jumeirah Village Circle,JVC-05,Apartment,1,2025-03,63400.0
+L00238,Jumeirah Village Circle,JVC-01,Apartment,2,2025-11,103400.0
+L00239,Jumeirah Village Circle,JVC-03,Apartment,1,2025-07,68200.0
+L00240,Jumeirah Village Circle,JVC-03,Villa,2,2025-02,157800.0
+L00241,Downtown Dubai,DT-01,Apartment,1,2025-02,158500.0
+L00242,Downtown Dubai,DT-06,Apartment,3,2025-01,281400.0
+L00243,Downtown Dubai,DT-06,Apartment,1,2025-08,160100.0
+L00244,Downtown Dubai,DT-04,Villa,3,2025-03,356800.0
+L00245,Downtown Dubai,DT-03,Apartment,3,2025-06,259300.0
+L00246,Downtown Dubai,DT-04,Apartment,2,2025-01,237700.0
+L00247,Downtown Dubai,DT-01,Apartment,1,2025-10,165400.0
+L00248,Downtown Dubai,DT-04,Apartment,1,2025-06,150900.0
+L00249,Downtown Dubai,DT-02,Apartment,2,2025-04,217000.0
+L00250,Downtown Dubai,DT-03,Apartment,1,2025-02,164000.0
+L00251,Downtown Dubai,DT-04,Apartment,2,2025-04,212300.0
+L00252,Downtown Dubai,DT-04,Apartment,3,2025-08,256300.0
+L00253,Downtown Dubai,DT-04,Apartment,3,2025-03,280300.0
+L00254,Downtown Dubai,DT-06,Villa,2,2025-06,359800.0
+L00255,Downtown Dubai,DT-03,Apartment,1,2025-07,174200.0
+L00256,Downtown Dubai,DT-05,Apartment,1,2025-05,164000.0
+L00257,Downtown Dubai,DT-01,Apartment,3,2025-09,289600.0
+L00258,Downtown Dubai,DT-02,Apartment,1,2025-08,168100.0
+L00259,Downtown Dubai,DT-02,Apartment,2,2025-02,211000.0
+L00260,Downtown Dubai,DT-05,Apartment,1,2025-08,174600.0
+L00261,Downtown Dubai,DT-01,Villa,1,2025-10,249700.0
+L00262,Downtown Dubai,DT-02,Apartment,1,2025-02,164100.0
+L00263,Downtown Dubai,DT-02,Villa,1,2025-09,269900.0
+L00264,Downtown Dubai,DT-04,Villa,2,2025-09,354200.0
+L00265,Downtown Dubai,DT-02,Apartment,3,2025-08,279900.0
+L00266,Downtown Dubai,DT-03,Apartment,1,2025-09,163700.0
+L00267,Downtown Dubai,DT-06,Apartment,3,2025-08,286400.0
+L00268,Downtown Dubai,DT-02,Apartment,2,2025-04,217800.0
+L00269,Downtown Dubai,DT-05,Apartment,3,2025-05,281200.0
+L00270,Downtown Dubai,DT-02,Villa,2,2025-11,352700.0
+L00271,Downtown Dubai,DT-02,Apartment,2,2025-10,237900.0
+L00272,Downtown Dubai,DT-04,Apartment,1,2025-08,166600.0
+L00273,Downtown Dubai,DT-03,Apartment,3,2025-05,289100.0
+L00274,Downtown Dubai,DT-04,Apartment,1,2025-03,163400.0
+L00275,Downtown Dubai,DT-01,Apartment,2,2025-11,210400.0
+L00276,Downtown Dubai,DT-01,Villa,1,2025-05,260700.0
+L00277,Downtown Dubai,DT-01,Apartment,3,2025-06,294400.0
+L00278,Downtown Dubai,DT-04,Apartment,2,2025-01,214800.0
+L00279,Downtown Dubai,DT-03,Apartment,1,2025-11,152400.0
+L00280,Downtown Dubai,DT-04,Apartment,2,2025-03,215900.0
+L00281,Downtown Dubai,DT-02,Apartment,3,2025-09,295100.0
+L00282,Downtown Dubai,DT-01,Apartment,3,2025-02,287300.0
+L00283,Downtown Dubai,DT-02,Apartment,1,2025-06,165900.0
+L00284,Downtown Dubai,DT-05,Apartment,3,2025-05,263200.0
+L00285,Downtown Dubai,DT-06,Apartment,2,2025-05,214600.0
+L00286,Downtown Dubai,DT-02,Villa,1,2025-06,259900.0
+L00287,Downtown Dubai,DT-06,Apartment,2,2025-02,204500.0
+L00288,Downtown Dubai,DT-04,Apartment,1,2025-01,156800.0
+L00289,Downtown Dubai,DT-01,Apartment,3,2025-01,268300.0
+L00290,Downtown Dubai,DT-01,Villa,3,2025-02,427500.0
+L00291,Downtown Dubai,DT-03,Apartment,1,2025-10,174700.0
+L00292,Downtown Dubai,DT-04,Apartment,2,2025-04,216700.0
+L00293,Downtown Dubai,DT-05,Apartment,1,2025-06,157500.0
+L00294,Downtown Dubai,DT-04,Apartment,1,2025-10,161200.0
+L00295,Downtown Dubai,DT-01,Villa,1,2025-03,267900.0
+L00296,Downtown Dubai,DT-06,Apartment,1,2025-02,160100.0
+L00297,Downtown Dubai,DT-02,Villa,3,2025-11,417300.0
+L00298,Downtown Dubai,DT-04,Apartment,1,2025-03,148000.0
+L00299,Downtown Dubai,DT-01,Apartment,3,2025-07,300600.0
+L00300,Downtown Dubai,DT-03,Apartment,2,2025-01,194000.0
+L00301,Downtown Dubai,DT-04,Apartment,2,2025-04,199600.0
+L00302,Downtown Dubai,DT-03,Apartment,1,2025-07,165700.0
+L00303,Downtown Dubai,DT-01,Apartment,2,2025-04,223400.0
+L00304,Downtown Dubai,DT-03,Apartment,3,2025-01,274500.0
+L00305,Downtown Dubai,DT-05,Villa,2,2025-03,362400.0
+L00306,Downtown Dubai,DT-06,Apartment,1,2025-12,181500.0
+L00307,Downtown Dubai,DT-03,Apartment,1,2025-03,151500.0
+L00308,Downtown Dubai,DT-03,Apartment,1,2025-03,159000.0
+L00309,Downtown Dubai,DT-04,Apartment,1,2025-11,157800.0
+L00310,Downtown Dubai,DT-04,Apartment,2,2025-05,212300.0
+L00311,Downtown Dubai,DT-05,Villa,1,2025-11,246000.0
+L00312,Downtown Dubai,DT-01,Apartment,1,2025-02,169600.0
+L00313,Downtown Dubai,DT-06,Villa,2,2025-10,368600.0
+L00314,Downtown Dubai,DT-03,Apartment,1,2025-01,154100.0
+L00315,Downtown Dubai,DT-01,Villa,1,2025-07,245500.0
+L00316,Downtown Dubai,DT-02,Apartment,3,2025-06,276200.0
+L00317,Downtown Dubai,DT-05,Apartment,1,2025-05,165700.0
+L00318,Downtown Dubai,DT-02,Apartment,3,2025-03,258400.0
+L00319,Downtown Dubai,DT-04,Apartment,1,2025-05,161700.0
+L00320,Downtown Dubai,DT-03,Villa,1,2025-12,244700.0
+L00321,Downtown Dubai,DT-02,Apartment,2,2025-06,221600.0
+L00322,Downtown Dubai,DT-03,Apartment,1,2025-07,162100.0
+L00323,Downtown Dubai,DT-04,Apartment,2,2025-02,216000.0
+L00324,Downtown Dubai,DT-06,Apartment,2,2025-03,214600.0
+L00325,Downtown Dubai,DT-04,Villa,2,2025-10,365300.0
+L00326,Downtown Dubai,DT-06,Villa,1,2025-01,258400.0
+L00327,Downtown Dubai,DT-06,Apartment,1,2025-07,175300.0
+L00328,Downtown Dubai,DT-06,Apartment,2,2025-07,195800.0
+L00329,Downtown Dubai,DT-02,Apartment,1,2025-06,163800.0
+L00330,Downtown Dubai,DT-06,Villa,1,2025-04,267200.0
+L00331,Downtown Dubai,DT-01,Apartment,2,2025-04,194000.0
+L00332,Downtown Dubai,DT-02,Villa,3,2025-07,427400.0
+L00333,Downtown Dubai,DT-06,Apartment,3,2025-03,244000.0
+L00334,Downtown Dubai,DT-03,Apartment,2,2025-10,194700.0
+L00335,Downtown Dubai,DT-05,Apartment,1,2025-08,160200.0
+L00336,Downtown Dubai,DT-01,Apartment,3,2025-02,276100.0
+L00337,Downtown Dubai,DT-05,Villa,1,2025-04,261600.0
+L00338,Downtown Dubai,DT-04,Apartment,1,2025-06,157300.0
+L00339,Downtown Dubai,DT-01,Apartment,1,2025-05,168800.0
+L00340,Downtown Dubai,DT-06,Apartment,1,2025-07,168300.0
+L00341,Downtown Dubai,DT-03,Apartment,3,2025-05,277500.0
+L00342,Downtown Dubai,DT-02,Villa,1,2025-10,271400.0
+L00343,Downtown Dubai,DT-06,Apartment,1,2025-11,168400.0
+L00344,Downtown Dubai,DT-03,Apartment,3,2025-01,300200.0
+L00345,Downtown Dubai,DT-04,Apartment,1,2025-01,157700.0
+L00346,Downtown Dubai,DT-03,Villa,3,2025-01,438900.0
+L00347,Downtown Dubai,DT-01,Apartment,2,2025-11,217100.0
+L00348,Downtown Dubai,DT-06,Apartment,1,2025-07,169700.0
+L00349,Downtown Dubai,DT-02,Apartment,1,2025-12,168600.0
+L00350,Downtown Dubai,DT-02,Apartment,3,2025-12,294700.0
+L00351,Downtown Dubai,DT-04,Villa,3,2025-10,411600.0
+L00352,Downtown Dubai,DT-04,Apartment,2,2025-02,216800.0
+L00353,Downtown Dubai,DT-06,Villa,2,2025-11,306000.0
+L00354,Downtown Dubai,DT-03,Apartment,1,2025-06,162500.0
+L00355,Downtown Dubai,DT-01,Apartment,2,2025-02,205300.0
+L00356,Downtown Dubai,DT-02,Apartment,1,2025-12,169300.0
+L00357,Downtown Dubai,DT-06,Villa,1,2025-03,253500.0
+L00358,Downtown Dubai,DT-04,Villa,1,2025-12,260800.0
+L00359,Downtown Dubai,DT-03,Apartment,1,2025-02,164600.0
+L00360,Downtown Dubai,DT-03,Apartment,2,2025-11,228300.0
+L00361,Dubai Marina,MAR-04,Apartment,3,2025-10,243200.0
+L00362,Dubai Marina,MAR-01,Apartment,1,2025-05,138600.0
+L00363,Dubai Marina,MAR-04,Apartment,2,2025-12,181000.0
+L00364,Dubai Marina,MAR-03,Apartment,2,2025-03,168500.0
+L00365,Dubai Marina,MAR-01,Apartment,2,2025-06,185500.0
+L00366,Dubai Marina,MAR-05,Apartment,1,2025-12,124200.0
+L00367,Dubai Marina,MAR-04,Apartment,1,2025-07,112900.0
+L00368,Dubai Marina,MAR-01,Apartment,1,2025-06,134800.0
+L00369,Dubai Marina,MAR-05,Apartment,2,2025-08,182800.0
+L00370,Dubai Marina,MAR-04,Apartment,3,2025-12,223400.0
+L00371,Dubai Marina,MAR-05,Villa,2,2025-01,274700.0
+L00372,Dubai Marina,MAR-06,Apartment,3,2025-06,226100.0
+L00373,Dubai Marina,MAR-02,Apartment,2,2025-05,171500.0
+L00374,Dubai Marina,MAR-05,Apartment,3,2025-05,224700.0
+L00375,Dubai Marina,MAR-01,Apartment,1,2025-09,121900.0
+L00376,Dubai Marina,MAR-03,Apartment,2,2025-02,155700.0
+L00377,Dubai Marina,MAR-02,Apartment,1,2025-11,125000.0
+L00378,Dubai Marina,MAR-05,Apartment,1,2025-02,134000.0
+L00379,Dubai Marina,MAR-02,Apartment,2,2025-11,174700.0
+L00380,Dubai Marina,MAR-05,Apartment,1,2025-05,133100.0
+L00381,Dubai Marina,MAR-02,Apartment,2,2025-04,167700.0
+L00382,Dubai Marina,MAR-01,Apartment,2,2025-01,165000.0
+L00383,Dubai Marina,MAR-01,Apartment,3,2025-10,221300.0
+L00384,Dubai Marina,MAR-03,Apartment,2,2025-05,182600.0
+L00385,Dubai Marina,MAR-05,Apartment,1,2025-03,131700.0
+L00386,Dubai Marina,MAR-03,Apartment,1,2025-02,117000.0
+L00387,Dubai Marina,MAR-06,Apartment,3,2025-03,237300.0
+L00388,Dubai Marina,MAR-04,Villa,3,2025-08,312200.0
+L00389,Dubai Marina,MAR-03,Villa,2,2025-11,307600.0
+L00390,Dubai Marina,MAR-05,Apartment,2,2025-01,180700.0
+L00391,Dubai Marina,MAR-03,Apartment,2,2025-05,167500.0
+L00392,Dubai Marina,MAR-06,Apartment,2,2025-02,160800.0
+L00393,Dubai Marina,MAR-05,Villa,3,2025-12,384400.0
+L00394,Dubai Marina,MAR-01,Apartment,2,2025-05,175900.0
+L00395,Dubai Marina,MAR-03,Apartment,1,2025-05,134600.0
+L00396,Dubai Marina,MAR-02,Apartment,3,2025-03,218300.0
+L00397,Dubai Marina,MAR-01,Apartment,1,2025-11,140300.0
+L00398,Dubai Marina,MAR-02,Apartment,3,2025-10,230200.0
+L00399,Dubai Marina,MAR-02,Villa,1,2025-09,207400.0
+L00400,Dubai Marina,MAR-03,Apartment,1,2025-12,124500.0
+L00401,Dubai Marina,MAR-05,Apartment,2,2025-04,177200.0
+L00402,Dubai Marina,MAR-05,Apartment,1,2025-11,142100.0
+L00403,Dubai Marina,MAR-03,Apartment,1,2025-12,134400.0
+L00404,Dubai Marina,MAR-05,Apartment,1,2025-10,123400.0
+L00405,Dubai Marina,MAR-01,Apartment,1,2025-05,128900.0
+L00406,Dubai Marina,MAR-03,Villa,2,2025-06,275400.0
+L00407,Dubai Marina,MAR-01,Apartment,1,2025-12,137100.0
+L00408,Dubai Marina,MAR-01,Apartment,2,2025-03,186800.0
+L00409,Dubai Marina,MAR-03,Apartment,1,2025-06,141500.0
+L00410,Dubai Marina,MAR-02,Apartment,3,2025-04,218900.0
+L00411,Dubai Marina,MAR-04,Apartment,1,2025-04,131900.0
+L00412,Dubai Marina,MAR-01,Apartment,1,2025-12,123200.0
+L00413,Dubai Marina,MAR-04,Apartment,1,2025-05,132200.0
+L00414,Dubai Marina,MAR-03,Apartment,3,2025-10,241700.0
+L00415,Dubai Marina,MAR-02,Apartment,1,2025-11,142400.0
+L00416,Dubai Marina,MAR-04,Apartment,2,2025-04,177200.0
+L00417,Dubai Marina,MAR-01,Villa,2,2025-10,304900.0
+L00418,Dubai Marina,MAR-01,Apartment,2,2025-11,186900.0
+L00419,Dubai Marina,MAR-01,Apartment,1,2025-09,123800.0
+L00420,Dubai Marina,MAR-02,Apartment,2,2025-07,177800.0
+L00421,Dubai Marina,MAR-05,Villa,1,2025-10,221000.0
+L00422,Dubai Marina,MAR-02,Apartment,1,2025-09,136600.0
+L00423,Dubai Marina,MAR-03,Apartment,3,2025-12,258300.0
+L00424,Dubai Marina,MAR-03,Apartment,2,2025-05,188800.0
+L00425,Dubai Marina,MAR-02,Apartment,3,2025-02,224700.0
+L00426,Dubai Marina,MAR-04,Apartment,3,2025-10,230100.0
+L00427,Dubai Marina,MAR-05,Apartment,1,2025-04,137900.0
+L00428,Dubai Marina,MAR-02,Villa,1,2025-08,197200.0
+L00429,Dubai Marina,MAR-06,Apartment,2,2025-09,175000.0
+L00430,Dubai Marina,MAR-03,Villa,1,2025-05,209500.0
+L00431,Dubai Marina,MAR-03,Apartment,2,2025-12,181500.0
+L00432,Dubai Marina,MAR-04,Apartment,3,2025-11,214900.0
+L00433,Dubai Marina,MAR-04,Apartment,1,2025-07,121100.0
+L00434,Dubai Marina,MAR-03,Villa,2,2025-01,282400.0
+L00435,Dubai Marina,MAR-03,Apartment,2,2025-09,176700.0
+L00436,Dubai Marina,MAR-01,Apartment,3,2025-08,220100.0
+L00437,Dubai Marina,MAR-01,Apartment,1,2025-05,125100.0
+L00438,Dubai Marina,MAR-02,Villa,1,2025-11,222600.0
+L00439,Dubai Marina,MAR-02,Apartment,1,2025-03,126500.0
+L00440,Dubai Marina,MAR-01,Apartment,1,2025-12,129000.0
+L00441,Dubai Marina,MAR-05,Apartment,2,2025-07,178600.0
+L00442,Dubai Marina,MAR-02,Apartment,2,2025-08,175500.0
+L00443,Dubai Marina,MAR-05,Apartment,1,2025-05,126400.0
+L00444,Dubai Marina,MAR-05,Apartment,1,2025-04,134700.0
+L00445,Dubai Marina,MAR-05,Apartment,3,2025-04,216700.0
+L00446,Dubai Marina,MAR-06,Apartment,1,2025-10,129200.0
+L00447,Dubai Marina,MAR-04,Apartment,2,2025-11,192400.0
+L00448,Dubai Marina,MAR-03,Apartment,2,2025-07,170100.0
+L00449,Dubai Marina,MAR-06,Apartment,2,2025-02,170300.0
+L00450,Dubai Marina,MAR-04,Apartment,1,2025-01,121800.0
+L00451,Dubai Marina,MAR-06,Apartment,2,2025-03,172600.0
+L00452,Dubai Marina,MAR-01,Apartment,2,2025-10,191800.0
+L00453,Dubai Marina,MAR-05,Apartment,2,2025-12,172500.0
+L00454,Dubai Marina,MAR-06,Apartment,2,2025-09,158500.0
+L00455,Dubai Marina,MAR-04,Apartment,2,2025-12,193200.0
+L00456,Dubai Marina,MAR-04,Apartment,1,2025-06,121200.0
+L00457,Dubai Marina,MAR-04,Apartment,2,2025-01,158700.0
+L00458,Dubai Marina,MAR-05,Apartment,1,2025-01,126100.0
+L00459,Dubai Marina,MAR-06,Apartment,1,2025-03,128800.0
+L00460,Dubai Marina,MAR-02,Apartment,1,2025-05,135100.0
+L00461,Dubai Marina,MAR-06,Apartment,3,2025-07,203500.0
+L00462,Dubai Marina,MAR-05,Apartment,1,2025-03,132000.0
+L00463,Dubai Marina,MAR-04,Villa,3,2025-07,370400.0
+L00464,Dubai Marina,MAR-03,Villa,3,2025-08,385500.0
+L00465,Dubai Marina,MAR-03,Villa,1,2025-07,221900.0
+L00466,Dubai Marina,MAR-02,Villa,3,2025-12,382600.0
+L00467,Dubai Marina,MAR-06,Apartment,2,2025-04,182600.0
+L00468,Dubai Marina,MAR-02,Apartment,1,2025-07,142900.0
+L00469,Dubai Marina,MAR-05,Apartment,1,2025-05,137800.0
+L00470,Dubai Marina,MAR-04,Apartment,1,2025-11,135200.0
+L00471,Dubai Marina,MAR-06,Apartment,1,2025-07,128500.0
+L00472,Dubai Marina,MAR-02,Apartment,1,2025-08,136700.0
+L00473,Dubai Marina,MAR-06,Apartment,3,2025-07,230500.0
+L00474,Dubai Marina,MAR-04,Apartment,1,2025-08,143000.0
+L00475,Dubai Marina,MAR-03,Villa,1,2025-10,212800.0
+L00476,Dubai Marina,MAR-04,Apartment,1,2025-11,141000.0
+L00477,Dubai Marina,MAR-05,Apartment,2,2025-08,170400.0
+L00478,Dubai Marina,MAR-06,Apartment,2,2025-06,191700.0
+L00479,Dubai Marina,MAR-05,Apartment,1,2025-03,127800.0
+L00480,Dubai Marina,MAR-03,Apartment,2,2025-01,165800.0
+L00481,Palm Jumeirah,PJ-04,Villa,2,2025-10,449400.0
+L00482,Palm Jumeirah,PJ-06,Apartment,1,2025-06,191400.0
+L00483,Palm Jumeirah,PJ-06,Apartment,1,2025-03,187300.0
+L00484,Palm Jumeirah,PJ-01,Villa,1,2025-10,325800.0
+L00485,Palm Jumeirah,PJ-04,Villa,3,2025-01,518800.0
+L00486,Palm Jumeirah,PJ-06,Villa,3,2025-10,514100.0
+L00487,Palm Jumeirah,PJ-02,Apartment,3,2025-07,352500.0
+L00488,Palm Jumeirah,PJ-06,Apartment,2,2025-08,259700.0
+L00489,Palm Jumeirah,PJ-04,Apartment,2,2025-09,237900.0
+L00490,Palm Jumeirah,PJ-04,Apartment,1,2025-06,188100.0
+L00491,Palm Jumeirah,PJ-01,Apartment,1,2025-09,178400.0
+L00492,Palm Jumeirah,PJ-05,Villa,2,2025-06,389100.0
+L00493,Palm Jumeirah,PJ-06,Apartment,3,2025-11,324500.0
+L00494,Palm Jumeirah,PJ-04,Villa,1,2025-08,292600.0
+L00495,Palm Jumeirah,PJ-04,Apartment,1,2025-12,190800.0
+L00496,Palm Jumeirah,PJ-06,Apartment,2,2025-05,262000.0
+L00497,Palm Jumeirah,PJ-01,Apartment,3,2025-04,331400.0
+L00498,Palm Jumeirah,PJ-02,Apartment,3,2025-11,331500.0
+L00499,Palm Jumeirah,PJ-02,Villa,2,2025-02,407000.0
+L00500,Palm Jumeirah,PJ-02,Apartment,1,2025-02,193600.0
+L00501,Palm Jumeirah,PJ-03,Apartment,1,2025-02,188800.0
+L00502,Palm Jumeirah,PJ-02,Apartment,2,2025-04,241500.0
+L00503,Palm Jumeirah,PJ-02,Apartment,1,2025-08,212300.0
+L00504,Palm Jumeirah,PJ-03,Apartment,3,2025-06,330700.0
+L00505,Palm Jumeirah,PJ-06,Apartment,1,2025-07,197100.0
+L00506,Palm Jumeirah,PJ-05,Apartment,1,2025-05,197500.0
+L00507,Palm Jumeirah,PJ-06,Apartment,2,2025-12,269600.0
+L00508,Palm Jumeirah,PJ-06,Apartment,2,2025-04,252800.0
+L00509,Palm Jumeirah,PJ-06,Apartment,1,2025-12,203400.0
+L00510,Palm Jumeirah,PJ-04,Apartment,3,2025-02,323400.0
+L00511,Palm Jumeirah,PJ-01,Villa,1,2025-06,289600.0
+L00512,Palm Jumeirah,PJ-01,Apartment,1,2025-12,200500.0
+L00513,Palm Jumeirah,PJ-05,Apartment,1,2025-07,200000.0
+L00514,Palm Jumeirah,PJ-05,Villa,1,2025-07,310800.0
+L00515,Palm Jumeirah,PJ-05,Apartment,1,2025-11,170400.0
+L00516,Palm Jumeirah,PJ-06,Apartment,3,2025-05,320100.0
+L00517,Palm Jumeirah,PJ-05,Apartment,1,2025-04,200200.0
+L00518,Palm Jumeirah,PJ-05,Apartment,2,2025-09,269400.0
+L00519,Palm Jumeirah,PJ-04,Apartment,2,2025-05,250500.0
+L00520,Palm Jumeirah,PJ-04,Villa,2,2025-05,429000.0
+L00521,Palm Jumeirah,PJ-01,Apartment,1,2025-11,185000.0
+L00522,Palm Jumeirah,PJ-04,Apartment,2,2025-02,258800.0
+L00523,Palm Jumeirah,PJ-02,Villa,2,2025-10,412300.0
+L00524,Palm Jumeirah,PJ-03,Villa,1,2025-09,319000.0
+L00525,Palm Jumeirah,PJ-01,Apartment,1,2025-07,205100.0
+L00526,Palm Jumeirah,PJ-03,Villa,1,2025-01,299100.0
+L00527,Palm Jumeirah,PJ-06,Apartment,1,2025-02,191800.0
+L00528,Palm Jumeirah,PJ-02,Apartment,1,2025-03,169800.0
+L00529,Palm Jumeirah,PJ-03,Apartment,1,2025-04,180700.0
+L00530,Palm Jumeirah,PJ-02,Villa,3,2025-10,533700.0
+L00531,Palm Jumeirah,PJ-05,Apartment,2,2025-07,266000.0
+L00532,Palm Jumeirah,PJ-05,Villa,1,2025-11,318500.0
+L00533,Palm Jumeirah,PJ-05,Apartment,3,2025-10,302800.0
+L00534,Palm Jumeirah,PJ-06,Apartment,1,2025-12,191200.0
+L00535,Palm Jumeirah,PJ-01,Apartment,2,2025-01,276300.0
+L00536,Palm Jumeirah,PJ-04,Apartment,1,2025-11,202200.0
+L00537,Palm Jumeirah,PJ-06,Apartment,1,2025-01,195400.0
+L00538,Palm Jumeirah,PJ-06,Villa,1,2025-06,314300.0
+L00539,Palm Jumeirah,PJ-06,Apartment,2,2025-06,250800.0
+L00540,Palm Jumeirah,PJ-03,Apartment,1,2025-04,215400.0
+L00541,Palm Jumeirah,PJ-04,Apartment,3,2025-07,333100.0
+L00542,Palm Jumeirah,PJ-05,Apartment,3,2025-12,323400.0
+L00543,Palm Jumeirah,PJ-01,Apartment,1,2025-02,194500.0
+L00544,Palm Jumeirah,PJ-02,Apartment,3,2025-08,381000.0
+L00545,Palm Jumeirah,PJ-03,Apartment,1,2025-07,185100.0
+L00546,Palm Jumeirah,PJ-02,Apartment,2,2025-10,265400.0
+L00547,Palm Jumeirah,PJ-01,Apartment,3,2025-08,336800.0
+L00548,Palm Jumeirah,PJ-02,Apartment,2,2025-03,268500.0
+L00549,Palm Jumeirah,PJ-03,Apartment,1,2025-06,207700.0
+L00550,Palm Jumeirah,PJ-02,Villa,1,2025-06,357500.0
+L00551,Palm Jumeirah,PJ-04,Villa,1,2025-12,303600.0
+L00552,Palm Jumeirah,PJ-05,Apartment,1,2025-06,197700.0
+L00553,Palm Jumeirah,PJ-06,Apartment,1,2025-04,198900.0
+L00554,Palm Jumeirah,PJ-01,Apartment,2,2025-08,237800.0
+L00555,Palm Jumeirah,PJ-05,Apartment,3,2025-12,335700.0
+L00556,Palm Jumeirah,PJ-06,Apartment,2,2025-04,270300.0
+L00557,Palm Jumeirah,PJ-06,Apartment,1,2025-01,192200.0
+L00558,Palm Jumeirah,PJ-02,Apartment,2,2025-03,256100.0
+L00559,Palm Jumeirah,PJ-02,Apartment,2,2025-05,262500.0
+L00560,Palm Jumeirah,PJ-02,Villa,2,2025-08,412500.0
+L00561,Palm Jumeirah,PJ-06,Apartment,1,2025-10,205600.0
+L00562,Palm Jumeirah,PJ-04,Apartment,1,2025-12,189600.0
+L00563,Palm Jumeirah,PJ-01,Apartment,2,2025-02,249100.0
+L00564,Palm Jumeirah,PJ-06,Apartment,2,2025-11,268600.0
+L00565,Palm Jumeirah,PJ-04,Villa,1,2025-11,319400.0
+L00566,Palm Jumeirah,PJ-05,Villa,2,2025-03,425300.0
+L00567,Palm Jumeirah,PJ-01,Apartment,2,2025-03,246200.0
+L00568,Palm Jumeirah,PJ-05,Villa,2,2025-02,393000.0
+L00569,Palm Jumeirah,PJ-02,Villa,2,2025-04,385100.0
+L00570,Palm Jumeirah,PJ-02,Apartment,1,2025-04,176300.0
+L00571,Palm Jumeirah,PJ-04,Apartment,2,2025-01,242800.0
+L00572,Palm Jumeirah,PJ-02,Apartment,2,2025-10,281100.0
+L00573,Palm Jumeirah,PJ-01,Apartment,1,2025-04,203800.0
+L00574,Palm Jumeirah,PJ-04,Villa,1,2025-11,319200.0
+L00575,Palm Jumeirah,PJ-01,Apartment,1,2025-03,198200.0
+L00576,Palm Jumeirah,PJ-01,Apartment,3,2025-10,342800.0
+L00577,Palm Jumeirah,PJ-06,Apartment,1,2025-01,191700.0
+L00578,Palm Jumeirah,PJ-03,Apartment,1,2025-12,193000.0
+L00579,Palm Jumeirah,PJ-03,Apartment,1,2025-06,205700.0
+L00580,Palm Jumeirah,PJ-02,Apartment,2,2025-02,267700.0
+L00581,Palm Jumeirah,PJ-05,Apartment,1,2025-05,198100.0
+L00582,Palm Jumeirah,PJ-05,Apartment,1,2025-01,202300.0
+L00583,Palm Jumeirah,PJ-01,Villa,3,2025-01,503800.0
+L00584,Palm Jumeirah,PJ-02,Apartment,3,2025-01,275800.0
+L00585,Palm Jumeirah,PJ-03,Apartment,2,2025-07,290500.0
+L00586,Palm Jumeirah,PJ-01,Villa,1,2025-07,325700.0
+L00587,Palm Jumeirah,PJ-06,Apartment,3,2025-01,332300.0
+L00588,Palm Jumeirah,PJ-06,Apartment,1,2025-09,220000.0
+L00589,Palm Jumeirah,PJ-03,Apartment,1,2025-07,206900.0
+L00590,Palm Jumeirah,PJ-05,Apartment,1,2025-04,169700.0
+L00591,Palm Jumeirah,PJ-02,Apartment,2,2025-08,251400.0
+L00592,Palm Jumeirah,PJ-01,Apartment,1,2025-03,186900.0
+L00593,Palm Jumeirah,PJ-02,Villa,1,2025-10,333400.0
+L00594,Palm Jumeirah,PJ-01,Apartment,2,2025-01,228700.0
+L00595,Palm Jumeirah,PJ-04,Apartment,3,2025-01,320600.0
+L00596,Palm Jumeirah,PJ-03,Apartment,2,2025-03,268100.0
+L00597,Palm Jumeirah,PJ-02,Apartment,3,2025-10,314000.0
+L00598,Palm Jumeirah,PJ-02,Apartment,1,2025-03,204400.0
+L00599,Palm Jumeirah,PJ-04,Apartment,3,2025-12,331500.0
+L00600,Palm Jumeirah,PJ-02,Apartment,1,2025-07,206700.0
+L00601,International City,IC-06,Apartment,3,2025-07,68300.0
+L00602,International City,IC-01,Apartment,1,2025-03,41400.0
+L00603,International City,IC-06,Apartment,2,2025-09,58600.0
+L00604,International City,IC-02,Villa,2,2025-10,85400.0
+L00605,International City,IC-03,Apartment,3,2025-04,65300.0
+L00606,International City,IC-02,Apartment,2,2025-08,51400.0
+L00607,International City,IC-03,Apartment,2,2025-02,53900.0
+L00608,International City,IC-06,Apartment,1,2025-07,41300.0
+L00609,International City,IC-05,Apartment,2,2025-08,59300.0
+L00610,International City,IC-02,Apartment,2,2025-10,55700.0
+L00611,International City,IC-05,Apartment,2,2025-02,48800.0
+L00612,International City,IC-04,Apartment,2,2025-09,52500.0
+L00613,International City,IC-01,Villa,2,2025-09,89400.0
+L00614,International City,IC-02,Apartment,3,2025-05,64400.0
+L00615,International City,IC-03,Apartment,1,2025-07,43300.0
+L00616,International City,IC-03,Apartment,3,2025-03,71900.0
+L00617,International City,IC-06,Apartment,1,2025-03,39700.0
+L00618,International City,IC-06,Apartment,3,2025-05,68200.0
+L00619,International City,IC-02,Apartment,3,2025-05,72800.0
+L00620,International City,IC-04,Apartment,1,2025-07,45100.0
+L00621,International City,IC-05,Apartment,2,2025-06,60500.0
+L00622,International City,IC-03,Apartment,1,2025-10,44900.0
+L00623,International City,IC-04,Apartment,2,2025-12,62700.0
+L00624,International City,IC-05,Apartment,1,2025-06,39600.0
+L00625,International City,IC-02,Apartment,1,2025-11,41900.0
+L00626,International City,IC-06,Apartment,2,2025-03,59500.0
+L00627,International City,IC-05,Villa,1,2025-08,70500.0
+L00628,International City,IC-01,Villa,2,2025-11,82800.0
+L00629,International City,IC-04,Apartment,1,2025-08,47900.0
+L00630,International City,IC-06,Apartment,1,2025-08,42900.0
+L00631,International City,IC-05,Apartment,1,2025-07,46600.0
+L00632,International City,IC-05,Apartment,1,2025-03,44400.0
+L00633,International City,IC-03,Apartment,1,2025-03,45100.0
+L00634,International City,IC-02,Apartment,3,2025-06,70400.0
+L00635,International City,IC-04,Apartment,1,2025-09,45900.0
+L00636,International City,IC-06,Apartment,2,2025-01,61900.0
+L00637,International City,IC-02,Apartment,1,2025-07,41400.0
+L00638,International City,IC-05,Apartment,3,2025-02,72200.0
+L00639,International City,IC-04,Apartment,3,2025-07,75500.0
+L00640,International City,IC-01,Apartment,3,2025-08,72500.0
+L00641,International City,IC-02,Apartment,1,2025-11,43500.0
+L00642,International City,IC-04,Apartment,1,2025-06,45700.0
+L00643,International City,IC-01,Apartment,3,2025-05,71700.0
+L00644,International City,IC-06,Apartment,3,2025-02,64700.0
+L00645,International City,IC-03,Villa,3,2025-05,118900.0
+L00646,International City,IC-06,Apartment,2,2025-09,56800.0
+L00647,International City,IC-01,Apartment,1,2025-02,43500.0
+L00648,International City,IC-01,Villa,3,2025-05,101600.0
+L00649,International City,IC-02,Apartment,2,2025-10,61700.0
+L00650,International City,IC-03,Villa,3,2025-11,119100.0
+L00651,International City,IC-06,Apartment,3,2025-12,70300.0
+L00652,International City,IC-01,Apartment,1,2025-06,44000.0
+L00653,International City,IC-05,Apartment,2,2025-03,57800.0
+L00654,International City,IC-04,Apartment,1,2025-08,40700.0
+L00655,International City,IC-04,Villa,1,2025-03,71600.0
+L00656,International City,IC-05,Apartment,3,2025-10,78400.0
+L00657,International City,IC-05,Apartment,2,2025-11,61200.0
+L00658,International City,IC-02,Villa,1,2025-11,72900.0
+L00659,International City,IC-03,Apartment,3,2025-09,75000.0
+L00660,International City,IC-03,Apartment,1,2025-07,46600.0
+L00661,International City,IC-05,Apartment,1,2025-05,40400.0
+L00662,International City,IC-04,Villa,1,2025-10,64000.0
+L00663,International City,IC-03,Apartment,1,2025-06,41800.0
+L00664,International City,IC-03,Apartment,2,2025-06,61000.0
+L00665,International City,IC-05,Apartment,1,2025-10,41700.0
+L00666,International City,IC-04,Apartment,2,2025-11,58500.0
+L00667,International City,IC-05,Apartment,2,2025-09,58400.0
+L00668,International City,IC-03,Villa,1,2025-07,68800.0
+L00669,International City,IC-02,Villa,1,2025-12,75300.0
+L00670,International City,IC-04,Apartment,3,2025-01,68900.0
+L00671,International City,IC-05,Apartment,3,2025-07,68900.0
+L00672,International City,IC-01,Villa,1,2025-06,66400.0
+L00673,International City,IC-04,Villa,1,2025-08,61200.0
+L00674,International City,IC-01,Apartment,2,2025-11,56900.0
+L00675,International City,IC-03,Apartment,2,2025-01,58200.0
+L00676,International City,IC-02,Apartment,1,2025-05,39000.0
+L00677,International City,IC-06,Apartment,1,2025-10,42800.0
+L00678,International City,IC-06,Apartment,2,2025-01,61600.0
+L00679,International City,IC-04,Apartment,1,2025-04,43400.0
+L00680,International City,IC-02,Apartment,1,2025-09,44500.0
+L00681,International City,IC-04,Apartment,1,2025-03,40500.0
+L00682,International City,IC-02,Apartment,2,2025-03,56400.0
+L00683,International City,IC-06,Apartment,3,2025-03,67500.0
+L00684,International City,IC-04,Apartment,3,2025-11,78600.0
+L00685,International City,IC-04,Apartment,2,2025-09,55500.0
+L00686,International City,IC-04,Apartment,1,2025-02,45200.0
+L00687,International City,IC-04,Apartment,3,2025-06,60300.0
+L00688,International City,IC-02,Apartment,3,2025-02,74700.0
+L00689,International City,IC-02,Apartment,2,2025-10,58900.0
+L00690,International City,IC-01,Apartment,1,2025-04,39700.0
+L00691,International City,IC-01,Apartment,1,2025-08,43700.0
+L00692,International City,IC-02,Apartment,3,2025-09,73000.0
+L00693,International City,IC-04,Apartment,2,2025-11,54400.0
+L00694,International City,IC-05,Apartment,2,2025-11,57600.0
+L00695,International City,IC-04,Apartment,3,2025-09,79900.0
+L00696,International City,IC-04,Apartment,1,2025-01,37500.0
+L00697,International City,IC-04,Apartment,1,2025-04,41300.0
+L00698,International City,IC-01,Villa,2,2025-01,92800.0
+L00699,International City,IC-03,Apartment,1,2025-01,44700.0
+L00700,International City,IC-02,Villa,1,2025-06,71600.0
+L00701,International City,IC-04,Villa,3,2025-01,110500.0
+L00702,International City,IC-01,Apartment,3,2025-06,64800.0
+L00703,International City,IC-01,Apartment,2,2025-03,60500.0
+L00704,International City,IC-05,Apartment,2,2025-09,57000.0
+L00705,International City,IC-04,Apartment,2,2025-05,59200.0
+L00706,International City,IC-04,Apartment,1,2025-06,44100.0
+L00707,International City,IC-06,Apartment,2,2025-03,57200.0
+L00708,International City,IC-04,Apartment,3,2025-05,78900.0
+L00709,International City,IC-04,Villa,2,2025-10,100200.0
+L00710,International City,IC-02,Apartment,1,2025-09,42600.0
+L00711,International City,IC-02,Apartment,1,2025-04,45000.0
+L00712,International City,IC-06,Apartment,3,2025-05,73000.0
+L00713,International City,IC-05,Apartment,1,2025-08,39600.0
+L00714,International City,IC-06,Apartment,1,2025-03,40900.0
+L00715,International City,IC-04,Apartment,1,2025-01,44000.0
+L00716,International City,IC-02,Apartment,1,2025-04,43300.0
+L00717,International City,IC-03,Apartment,1,2025-12,43500.0
+L00718,International City,IC-06,Apartment,2,2025-12,68100.0
+L00719,International City,IC-05,Villa,1,2025-02,63500.0
+L00720,International City,IC-04,Apartment,3,2025-06,73800.0
